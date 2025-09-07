@@ -1,0 +1,136 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; line-height: 1.6; }
+
+/* Navbar */
+.navbar { display: flex; justify-content: space-between; align-items: center; padding: 1rem; background: #2e7d32; color: #fff; }
+.navbar .menu { list-style: none; display: flex; gap: 1rem; }
+.btn-primary { background: #ffcc00; border: none; padding: 0.5rem 1rem; cursor: pointer; border-radius: 5px; }
+.btn-secondary { background: #fff; padding: 0.5rem 1rem; border-radius: 5px; }
+
+/* Banner */
+.banner { text-align: center; padding: 3rem 1rem; background: #c8e6c9; }
+
+/* Shop */
+.shop { display: flex; gap: 1rem; padding: 1rem; }
+.categories, .cart { flex: 1; background: #f4f4f4; padding: 1rem; border-radius: 10px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+
+.card { border: 1px solid #ddd; border-radius: 10px; padding: 1rem; background: #fff; text-align: center; }
+.card img { max-width: 100%; border-radius: 10px; }
+.tree-name { cursor: pointer; color: #2e7d32; text-decoration: underline; }
+
+/* Category buttons */
+.categories button {
+  display: block;
+  width: 100%;
+  margin: 5px 0;
+  padding: 8px;
+  border: 1px solid #2e7d32;
+  background: #fff;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+.categories button:hover { background: #e8f5e9; }
+.categories button.active {
+  background: #2e7d32;
+  color: white;
+  font-weight: bold;
+}
+
+/* About */
+.about { display: flex; gap: 1rem; padding: 2rem; align-items: center; }
+.about img { width: 40%; border-radius: 10px; }
+
+/* Impact */
+.impact { display: flex; justify-content: space-around; padding: 2rem; background: #e8f5e9; }
+
+/* Donate */
+.donate { text-align: center; padding: 2rem; background: #2e7d32; color: white; }
+.donate form { display: flex; flex-direction: column; gap: 1rem; max-width: 300px; margin: auto; }
+.donate input, .donate select { padding: 0.5rem; border-radius: 5px; border: none; }
+
+/* Footer */
+footer { background: #1b5e20; color: white; text-align: center; padding: 1rem; margin-top: 1rem; }
+
+/* Cart remove + clear */
+.remove-btn {
+  margin-left: 10px;
+  background: red;
+  color: white;
+  border: none;
+  padding: 2px 6px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.remove-btn:hover { background: darkred; }
+
+.btn-clear {
+  margin-top: 10px;
+  background: #d32f2f;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  transition: 0.3s;
+}
+.btn-clear:hover { background: #b71c1c; }
+
+/* Spinner */
+.spinner {
+  position: fixed;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1000;
+}
+.loader {
+  border: 6px solid #f3f3f3;
+  border-top: 6px solid #2e7d32;
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  animation: spin 1s linear infinite;
+}
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+.hidden { display: none; }
+
+/* Modal */
+.modal {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0,0,0,0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2000;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease-in-out;
+}
+.modal.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+.modal-content {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  max-width: 500px;
+  width: 90%;
+  transform: scale(0.9);
+  transition: transform 0.3s ease-in-out;
+}
+.modal.show .modal-content { transform: scale(1); }
+.close { float: right; font-size: 24px; cursor: pointer; }
+
+/* Responsive */
+@media(max-width: 768px){
+  .shop { flex-direction: column; }
+  .about { flex-direction: column; text-align: center; }
+  .about img { width: 100%; }
+}

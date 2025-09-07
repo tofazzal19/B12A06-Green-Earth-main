@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Green Earth</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">🌱 Green Earth</div>
+    <ul class="menu">
+      <li>About</li>
+      <li>Gallery</li>
+      <li>Plant a Tree</li>
+    </ul>
+    <button class="btn-primary">Plant a Tree</button>
+  </nav>
+
+  <!-- Banner -->
+  <section class="banner">
+    <!-- <div class="flex">
+        <img src="assets/hero-leaf1.png"  class="flex-1 ml-10px" alt="">
+    <div>
+    <h1>Plant a Tree, Grow a Future</h1>
+    <p>Join our mission to plant trees and make the Earth greener.</p>
+    <button class="btn-secondary">Get Involved</button>
+    </div>
+    <img src="assets/hero-leaf2.png" class="flex-1" alt="">
+    </div> -->
+    <a href="" class="flex items-center">
+        <span class="text-lg font-bold"><img src="assets/hero-leaf1.png" alt=""></span>
+        <div>
+       <h1>Plant a Tree, Grow a Future</h1>
+        <p>Join our mission to plant trees and make the Earth greener.</p>
+        <button class="btn-secondary">Get Involved</button>
+        </div>
+        <span class="text-lg font-bold"><img src="assets/hero-leaf2.png" alt=""></span>
+        </a>
+  </section>
+
+  <!-- Categories + Trees -->
+  <section class="shop">
+    <aside class="categories">
+      <h3>Categories</h3>
+      <div id="category-list"></div>
+    </aside>
+    <main>
+      <h2>Choose Your Trees</h2>
+      <div id="tree-container" class="grid"></div>
+    </main>
+    <aside class="cart">
+      <h3>Your Cart (<span id="cart-count">0</span>)</h3>
+      <ul id="cart-items"></ul>
+      <p>Total: $<span id="cart-total">0</span></p>
+      <button id="clear-cart" class="btn-clear">Clear Cart</button>
+    </aside>
+  </section>
+
+  <!-- About -->
+  <section class="about">
+    <img src="assets/about.png" alt="Tree">
+    <div>
+      <h2>About the Campaign</h2>
+      <p>Green Earth is a global plantation initiative dedicated to restoring forests and fighting climate change.</p>
+    </div>
+  </section>
+
+  <!-- Impact -->
+  <section class="impact">
+    <div><h3>500K+</h3><p>Trees Planted</p></div>
+    <div><h3>120+</h3><p>Communities Involved</p></div>
+    <div><h3>30+</h3><p>Countries Reached</p></div>
+  </section>
+
+  <!-- Donate -->
+  <section class="donate">
+    <h2>Plant a Tree Today</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email Address" required>
+      <select>
+        <option value="1">1 Tree</option>
+        <option value="5">5 Trees</option>
+        <option value="10">10 Trees</option>
+      </select>
+      <button class="btn-primary" type="submit">Donate Now</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Green Earth. All Rights Reserved.</p>
+  </footer>
+
+  <!-- Spinner -->
+  <div id="spinner" class="spinner hidden">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Modal -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span id="modal-close" class="close">&times;</span>
+      <div id="modal-body"></div>
+    </div>
+  </div>
+
+<link rel="stylesheet" href="style.css">
+<script src="app.js"></script>
+
+</body>
+</html>
